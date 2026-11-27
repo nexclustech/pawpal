@@ -1,0 +1,6 @@
+{
+  "name": "PawPal",
+  "description": "All-in-one pet care platform for Karachi pet owners — discover veterinary clinics, book grooming appointments, manage pet profiles and vaccination reminders, explore pet food and accessories, and browse pet adoptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
